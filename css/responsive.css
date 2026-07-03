@@ -1,0 +1,776 @@
+/* ==========================================
+   PROMPTVAULT
+   responsive.css
+   Part 1
+   Desktop • Laptop • Tablet
+========================================== */
+
+/* ==========================================
+   LARGE DESKTOP
+   <= 1400px
+========================================== */
+
+@media (max-width: 1400px) {
+
+    .dashboard {
+
+        padding: 32px;
+
+    }
+
+    .stats-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .analytics-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .prompt-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+/* ==========================================
+   LAPTOP
+   <= 1200px
+========================================== */
+
+@media (max-width: 1200px) {
+
+    :root {
+
+        --sidebar-width: 240px;
+
+    }
+
+    .header {
+
+        padding: 0 24px;
+
+    }
+
+    .dashboard {
+
+        padding: 28px;
+
+    }
+
+    .hero,
+    .statistics-hero {
+
+        flex-wrap: wrap;
+
+        align-items: flex-start;
+
+        gap: 20px;
+
+    }
+
+    .hero .primary-btn,
+    .statistics-hero .primary-btn {
+
+        margin-top: 8px;
+
+    }
+
+    .analytics-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+/* ==========================================
+   TABLET
+   <= 992px
+========================================== */
+
+@media (max-width: 992px) {
+
+    .app {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    /* Sidebar */
+
+    .sidebar {
+
+        position: fixed;
+
+        top: 0;
+
+        left: -100%;
+
+        width: 290px;
+
+        height: 100vh;
+
+        z-index: 1000;
+
+        transition: left .3s ease;
+
+        box-shadow: var(--shadow-lg);
+
+    }
+
+    .sidebar.show {
+
+        left: 0;
+
+    }
+
+    /* Header */
+
+    .header {
+
+        padding: 0 20px;
+
+        gap: 16px;
+
+    }
+
+    .menu-btn {
+
+        display: flex;
+
+    }
+
+    .search-box {
+
+        flex: 1;
+
+        max-width: none;
+
+    }
+
+    /* Dashboard */
+
+    .dashboard {
+
+        padding: 24px;
+
+    }
+
+    /* Hero */
+
+    .hero,
+    .statistics-hero {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    /* Statistics */
+
+    .stats-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    /* Cards */
+
+    .prompt-grid,
+
+    .analytics-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    /* Footer */
+
+    .footer {
+
+        padding: 22px;
+
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+   <= 768px
+========================================== */
+
+@media (max-width: 768px) {
+
+    .header {
+
+        height: auto;
+
+        padding: 16px;
+
+        flex-wrap: wrap;
+
+        gap: 14px;
+
+    }
+
+    .search-box {
+
+        order: 3;
+
+        width: 100%;
+
+        max-width: 100%;
+
+    }
+
+    .header-actions {
+
+        margin-left: auto;
+
+    }
+
+    .dashboard {
+
+        padding: 20px;
+
+    }
+
+    .hero,
+    .statistics-hero {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .hero h1,
+    .statistics-hero h1 {
+
+        font-size: 1.75rem;
+
+    }
+
+    .hero p,
+    .statistics-hero p {
+
+        font-size: .95rem;
+
+    }
+
+    .primary-btn {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+    .stats-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .prompt-grid,
+    .analytics-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .stat-card,
+    .prompt-card,
+    .analytics-card {
+
+        padding: 22px;
+
+    }
+
+    .card-footer {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 18px;
+
+    }
+
+    .actions {
+
+        width: 100%;
+
+        justify-content: flex-end;
+
+    }
+
+    .analytics-table {
+
+        overflow-x: auto;
+
+    }
+
+    .analytics-table table {
+
+        min-width: 650px;
+
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+   <= 576px
+========================================== */
+
+@media (max-width: 576px) {
+
+    .sidebar {
+
+        width: 260px;
+
+    }
+
+    .header {
+
+        padding: 14px;
+
+    }
+
+    .dashboard {
+
+        padding: 16px;
+
+    }
+
+    .hero h1,
+    .statistics-hero h1 {
+
+        font-size: 1.5rem;
+
+    }
+
+    .section-title {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+
+    }
+
+    .prompt-card h3,
+    .analytics-card h3 {
+
+        font-size: 1rem;
+
+    }
+
+    .tags {
+
+        gap: 6px;
+
+    }
+
+    .tags span {
+
+        font-size: .75rem;
+
+        padding: 6px 10px;
+
+    }
+
+    .actions button {
+
+        width: 36px;
+
+        height: 36px;
+
+    }
+
+    .progress-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 4px;
+
+    }
+
+}
+
+/* ==========================================
+   EXTRA SMALL
+   <= 400px
+========================================== */
+
+@media (max-width: 400px) {
+
+    .avatar {
+
+        width: 40px;
+
+        height: 40px;
+
+        font-size: .8rem;
+
+    }
+
+    .icon-btn {
+
+        width: 40px;
+
+        height: 40px;
+
+    }
+
+    .search-box {
+
+        height: 46px;
+
+        padding: 0 14px;
+
+    }
+
+    .primary-btn {
+
+        padding: 12px 18px;
+
+        font-size: .9rem;
+
+    }
+
+    .stat-card h2 {
+
+        font-size: 1.7rem;
+
+    }
+
+    .stat-card,
+    .prompt-card,
+    .analytics-card {
+
+        padding: 18px;
+
+    }
+
+    .chart-container {
+
+        height: 180px;
+
+    }
+
+}
+
+/* ==========================================
+   PROMPTVAULT
+   responsive.css
+   Part 3
+   Landscape • Accessibility • Utilities
+========================================== */
+
+/* ==========================================
+   LANDSCAPE MOBILE
+========================================== */
+
+@media (max-height:700px) {
+
+    .sidebar {
+
+        overflow-y: auto;
+
+    }
+
+    .hero,
+    .statistics-hero {
+
+        margin-bottom: 2rem;
+
+    }
+
+}
+
+/* ==========================================
+   LARGE LANDSCAPE TABLETS
+========================================== */
+
+@media (orientation:landscape) and (max-height:600px) {
+
+    .dashboard {
+
+        padding: 20px;
+
+    }
+
+    .hero,
+    .statistics-hero {
+
+        margin-bottom: 24px;
+
+    }
+
+    .stats-grid {
+
+        gap: 18px;
+
+    }
+
+}
+
+/* ==========================================
+   TOUCH DEVICES
+========================================== */
+
+@media (hover:none) {
+
+    .actions button:hover,
+    .primary-btn:hover,
+    .sidebar nav a:hover,
+    .upgrade-card:hover,
+    .stat-card:hover,
+    .prompt-card:hover,
+    .analytics-card:hover {
+
+        transform: none;
+
+    }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion:reduce) {
+
+    *,
+
+    *::before,
+
+    *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}
+
+/* ==========================================
+   HIGH CONTRAST MODE
+========================================== */
+
+@media (prefers-contrast:more) {
+
+    .prompt-card,
+    .stat-card,
+    .analytics-card,
+    .sidebar,
+    .header {
+
+        border-width: 2px;
+
+    }
+
+    .primary-btn {
+
+        border: 2px solid currentColor;
+
+    }
+
+}
+
+/* ==========================================
+   PRINT
+========================================== */
+
+@media print {
+
+    body {
+
+        background: #fff;
+
+    }
+
+    .sidebar,
+    .header,
+    .footer,
+    .menu-btn,
+    .header-actions,
+    .primary-btn,
+    .actions {
+
+        display: none !important;
+
+    }
+
+    .app {
+
+        display: block;
+
+    }
+
+    .dashboard {
+
+        padding: 0;
+
+    }
+
+    .prompt-card,
+    .stat-card,
+    .analytics-card {
+
+        box-shadow: none !important;
+
+        border: 1px solid #ccc;
+
+        break-inside: avoid;
+
+        margin-bottom: 20px;
+
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE UTILITIES
+========================================== */
+
+.hide-mobile {
+
+    display: block;
+
+}
+
+.show-mobile {
+
+    display: none;
+
+}
+
+@media (max-width:768px) {
+
+    .hide-mobile {
+
+        display: none !important;
+
+    }
+
+    .show-mobile {
+
+        display: block !important;
+
+    }
+
+}
+
+.hide-tablet {
+
+    display: block;
+
+}
+
+.show-tablet {
+
+    display: none;
+
+}
+
+@media (max-width:992px) {
+
+    .hide-tablet {
+
+        display: none !important;
+
+    }
+
+    .show-tablet {
+
+        display: block !important;
+
+    }
+
+}
+
+/* ==========================================
+   FLEX HELPERS
+========================================== */
+
+.flex-column-mobile {
+
+    display: flex;
+
+}
+
+@media (max-width:768px) {
+
+    .flex-column-mobile {
+
+        flex-direction: column;
+
+    }
+
+}
+
+/* ==========================================
+   GRID HELPERS
+========================================== */
+
+.grid-2 {
+
+    display: grid;
+
+    grid-template-columns: repeat(2,1fr);
+
+    gap: 20px;
+
+}
+
+@media (max-width:768px) {
+
+    .grid-2 {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+/* ==========================================
+   SAFE AREA SUPPORT
+========================================== */
+
+@supports (padding:max(0px)) {
+
+    .header {
+
+        padding-left: max(20px, env(safe-area-inset-left));
+
+        padding-right: max(20px, env(safe-area-inset-right));
+
+    }
+
+    .dashboard {
+
+        padding-bottom: max(24px, env(safe-area-inset-bottom));
+
+    }
+
+}
+
+/* ==========================================
+   END OF FILE
+========================================== */

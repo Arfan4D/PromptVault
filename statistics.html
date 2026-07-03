@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="PromptVault Statistics Dashboard">
+
+    <meta name="author" content="Arfan Khan">
+
+    <title>Statistics | PromptVault</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ==========================================
+         SIDEBAR
+    =========================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">PV</div>
+
+            <div class="logo-text">
+
+                <h2>PromptVault</h2>
+                <p>AI Prompt Organizer</p>
+
+            </div>
+
+        </a>
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-link">
+
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+
+            </a>
+
+            <a href="prompts.html" class="nav-link">
+
+                <i data-lucide="library"></i>
+                <span>All Prompts</span>
+
+            </a>
+
+            <a href="favorites.html" class="nav-link">
+
+                <i data-lucide="star"></i>
+                <span>Favorites</span>
+
+            </a>
+
+            <a href="categories.html" class="nav-link">
+
+                <i data-lucide="tag"></i>
+                <span>Categories</span>
+
+            </a>
+
+            <a href="statistics.html" class="nav-link active">
+
+                <i data-lucide="bar-chart-3"></i>
+                <span>Statistics</span>
+
+            </a>
+
+            <a href="settings.html" class="nav-link">
+
+                <i data-lucide="settings"></i>
+                <span>Settings</span>
+
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+
+            <small>Storage Usage</small>
+
+            <div class="storage-bar">
+                <div class="storage-fill" style="width:42%"></div>
+            </div>
+
+            <p>42 MB Used</p>
+
+        </div>
+
+    </aside>
+
+    <!-- ==========================================
+         MAIN CONTENT STARTS HERE
+    =========================================== -->
+
+    <main class="main">
+
+                <!-- ==========================================
+             HEADER
+        =========================================== -->
+
+        <header class="header">
+
+            <button
+                id="menuBtn"
+                class="icon-btn menu-btn"
+                type="button"
+                aria-label="Open Sidebar">
+
+                <i data-lucide="menu"></i>
+
+            </button>
+
+            <div class="header-title">
+
+                <h1>
+
+                    Statistics Dashboard
+
+                </h1>
+
+                <p>
+
+                    Visual overview of your prompt collection
+
+                </p>
+
+            </div>
+
+            <div class="header-actions">
+
+                <button
+                    id="themeToggle"
+                    class="icon-btn"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                    <i data-lucide="moon"></i>
+
+                </button>
+
+                <button
+                    class="icon-btn"
+                    type="button"
+                    aria-label="Notifications">
+
+                    <i data-lucide="bell"></i>
+
+                </button>
+
+                <button
+                    class="avatar"
+                    type="button"
+                    aria-label="User Profile">
+
+                    AK
+
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- ==========================================
+             DASHBOARD CONTENT
+        =========================================== -->
+
+        <section class="dashboard">
+
+            <!-- HERO -->
+
+            <section class="hero">
+
+                <div>
+
+                    <h1>
+
+                        📊 Analytics Overview
+
+                    </h1>
+
+                    <p>
+
+                        Track your prompt usage, categories, and AI model distribution.
+
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- ==========================================
+                 STATS CARDS
+            =========================================== -->
+
+            <section class="stats-grid">
+
+                <article class="stat-card">
+
+                    <i data-lucide="files"></i>
+
+                    <h2 id="statTotal">
+
+                        0
+
+                    </h2>
+
+                    <p>
+
+                        Total Prompts
+
+                    </p>
+
+                </article>
+
+                <article class="stat-card">
+
+                    <i data-lucide="star"></i>
+
+                    <h2 id="statFavorites">
+
+                        0
+
+                    </h2>
+
+                    <p>
+
+                        Favorites
+
+                    </p>
+
+                </article>
+
+                <article class="stat-card">
+
+                    <i data-lucide="folder"></i>
+
+                    <h2 id="statCategories">
+
+                        0
+
+                    </h2>
+
+                    <p>
+
+                        Categories
+
+                    </p>
+
+                </article>
+
+                <article class="stat-card">
+
+                    <i data-lucide="bot"></i>
+
+                    <h2 id="statModels">
+
+                        0
+
+                    </h2>
+
+                    <p>
+
+                        AI Models
+
+                    </p>
+
+                </article>
+
+            </section>
+
+            <!-- ==========================================
+                 INSIGHTS SECTION
+            =========================================== -->
+
+            <section class="section">
+
+                <div class="section-title">
+
+                    <h2>
+
+                        Insights
+
+                    </h2>
+
+                    <span>
+
+                        AI usage distribution
+
+                    </span>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+
+                        <i data-lucide="pie-chart"></i>
+
+                        <h2>
+
+                            Model Usage
+
+                        </h2>
+
+                        <p>
+
+                            Distribution of prompts by AI models
+
+                        </p>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <i data-lucide="tag"></i>
+
+                        <h2>
+
+                            Category Usage
+
+                        </h2>
+
+                        <p>
+
+                            Most used prompt categories
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+                  <!-- ==========================================
+                 ANALYTICS BREAKDOWN
+            =========================================== -->
+
+            <section class="section">
+
+                <div class="section-title">
+
+                    <h2>
+
+                        Detailed Analytics
+
+                    </h2>
+
+                    <span>
+
+                        Breakdown of your prompt data
+
+                    </span>
+
+                </div>
+
+                <div class="analytics-grid">
+
+                    <!-- Category Breakdown -->
+
+                    <div class="analytics-card">
+
+                        <h3>
+
+                            Category Breakdown
+
+                        </h3>
+
+                        <p>
+
+                            Distribution of prompts by category
+
+                        </p>
+
+                        <div id="categoryStats" class="chart-container">
+
+                            <!-- JS will render bars here -->
+
+                            <div class="empty-chart">
+
+                                No data available
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Model Breakdown -->
+
+                    <div class="analytics-card">
+
+                        <h3>
+
+                            AI Model Breakdown
+
+                        </h3>
+
+                        <p>
+
+                            Usage distribution across AI models
+
+                        </p>
+
+                        <div id="modelStats" class="chart-container">
+
+                            <!-- JS will render bars here -->
+
+                            <div class="empty-chart">
+
+                                No data available
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ==========================================
+                 USAGE INSIGHTS
+            =========================================== -->
+
+            <section class="section">
+
+                <div class="section-title">
+
+                    <h2>
+
+                        Usage Insights
+
+                    </h2>
+
+                    <span>
+
+                        How you interact with prompts
+
+                    </span>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+
+                        <i data-lucide="activity"></i>
+
+                        <h2>
+
+                            Most Active Category
+
+                        </h2>
+
+                        <p id="topCategory">
+
+                            Loading...
+
+                        </p>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <i data-lucide="cpu"></i>
+
+                        <h2>
+
+                            Most Used Model
+
+                        </h2>
+
+                        <p id="topModel">
+
+                            Loading...
+
+                        </p>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <i data-lucide="clock"></i>
+
+                        <h2>
+
+                            Recent Activity
+
+                        </h2>
+
+                        <p id="recentActivity">
+
+                            Loading...
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+          <!-- ==========================================
+             FOOTER
+        =========================================== -->
+
+        <footer class="footer">
+
+            <p>
+
+                © 2026 <strong>PromptVault</strong>
+
+                <span>|</span>
+
+                Statistics Dashboard Module
+
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- ==========================================
+     JAVASCRIPT
+========================================== -->
+
+<script src="js/storage.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+
+<!-- ==========================================
+     STATISTICS INITIALIZER
+========================================== -->
+
+<script>
+
+    document.addEventListener("DOMContentLoaded", () => {
+
+        /* ===============================
+           LUCIDE ICONS
+        =============================== */
+
+        if (typeof lucide !== "undefined") {
+
+            lucide.createIcons();
+
+        }
+
+        /* ===============================
+           LOAD STATISTICS FROM STORAGE
+        =============================== */
+
+        function loadStatistics() {
+
+            const data = Storage.getStatistics();
+
+            const setText = (id, value) => {
+
+                const el = document.getElementById(id);
+
+                if (el) el.textContent = value;
+
+            };
+
+            setText("statTotal", data.total);
+            setText("statFavorites", data.favorites);
+            setText("statCategories", data.categories);
+            setText("statModels", data.models);
+
+        }
+
+        loadStatistics();
+
+        /* ===============================
+           OPTIONAL: AUTO REFRESH
+        =============================== */
+
+        setInterval(() => {
+
+            loadStatistics();
+
+        }, 5000);
+
+    });
+
+</script>
+
+</body>
+</html>                

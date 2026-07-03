@@ -1,0 +1,189 @@
+/* ==========================================
+   PROMPTVAULT
+   variables.css
+   Design Tokens & Theme System
+========================================== */
+
+/* ==========================================
+   LIGHT THEME (DEFAULT)
+========================================== */
+
+:root {
+
+    /* ========= Brand ========= */
+
+    --primary: #4F46E5;
+    --primary-dark: #4338CA;
+    --primary-light: #EEF2FF;
+
+    /* ========= Background ========= */
+
+    --bg: #F8FAFC;
+    --surface: #FFFFFF;
+    --card: #FFFFFF;
+
+    /* ========= Text ========= */
+
+    --text: #0F172A;
+    --text-light: #64748B;
+    --heading: #020617;
+
+    /* ========= Border ========= */
+
+    --border: #E2E8F0;
+
+    /* ========= Status ========= */
+
+    --success: #22C55E;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+
+    /* ========= Radius ========= */
+
+    --radius-sm: 8px;
+    --radius: 16px;
+    --radius-lg: 24px;
+
+    /* ========= Shadows ========= */
+
+    --shadow-sm: 0 2px 8px rgba(15,23,42,.05);
+
+    --shadow: 0 8px 24px rgba(15,23,42,.08);
+
+    --shadow-lg: 0 20px 60px rgba(15,23,42,.10);
+
+    /* ========= Layout ========= */
+
+    --sidebar-width: 270px;
+
+    --header-height: 75px;
+
+    --container: 1400px;
+
+    /* ========= Animation ========= */
+
+    --transition: .25s ease;
+
+}
+
+/* ==========================================
+   DARK THEME
+========================================== */
+
+html.dark {
+
+    --bg: #0F172A;
+
+    --surface: #111827;
+
+    --card: #1E293B;
+
+    --text: #F8FAFC;
+
+    --text-light: #CBD5E1;
+
+    --heading: #FFFFFF;
+
+    --border: #334155;
+
+}
+
+/* ==========================================
+   GLOBAL THEME COLORS
+========================================== */
+
+html,
+body {
+
+    background: var(--bg);
+
+    color: var(--text);
+
+}
+
+/* ==========================================
+   COMMON COMPONENTS
+========================================== */
+
+html.dark .sidebar,
+html.dark .header,
+html.dark .footer {
+
+    background: var(--surface);
+
+}
+
+html.dark .search-box,
+html.dark .icon-btn,
+html.dark input,
+html.dark textarea,
+html.dark select,
+html.dark .modal,
+html.dark .filter-bar {
+
+    background: var(--card);
+
+    color: var(--text);
+
+    border-color: var(--border);
+
+}
+
+html.dark .prompt-card,
+html.dark .stat-card,
+html.dark .analytics-card,
+html.dark .category-card {
+
+    background: var(--card);
+
+    border-color: var(--border);
+
+    box-shadow: none;
+
+}
+
+html.dark .storage-bar {
+
+    background: var(--border);
+
+}
+
+html.dark .badge {
+
+    background: rgba(79,70,229,.18);
+
+    color: #C7D2FE;
+
+}
+
+html.dark .tags span {
+
+    background: var(--border);
+
+    color: var(--text);
+
+}
+
+html.dark a {
+
+    color: var(--text);
+
+}
+
+/* ==========================================
+   SMOOTH THEME TRANSITION
+========================================== */
+
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+
+    transition:
+        background-color .25s ease,
+        color .25s ease,
+        border-color .25s ease,
+        fill .25s ease,
+        stroke .25s ease,
+        box-shadow .25s ease;
+
+}

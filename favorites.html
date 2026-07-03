@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="PromptVault - Favorite AI Prompts">
+
+    <meta
+        name="author"
+        content="Arfan Khan">
+
+    <title>Favorites | PromptVault</title>
+
+    <!-- Google Fonts -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/reset.css">
+
+    <link rel="stylesheet" href="css/variables.css">
+
+    <link rel="stylesheet" href="css/layout.css">
+
+    <link rel="stylesheet" href="css/sidebar.css">
+
+    <link rel="stylesheet" href="css/header.css">
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="stylesheet" href="css/modal.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ==========================================
+         SIDEBAR
+    =========================================== -->
+
+    <aside
+        class="sidebar"
+        id="sidebar">
+
+        <!-- Logo -->
+
+        <a
+            href="index.html"
+            class="logo"
+            aria-label="PromptVault Home">
+
+            <div class="logo-icon">
+
+                PV
+
+            </div>
+
+            <div class="logo-text">
+
+                <h2>
+
+                    PromptVault
+
+                </h2>
+
+                <p>
+
+                    AI Prompt Organizer
+
+                </p>
+
+            </div>
+
+        </a>
+
+        <!-- Navigation -->
+
+        <nav
+            class="sidebar-nav"
+            aria-label="Primary Navigation">
+
+            <a
+                href="index.html"
+                class="nav-link">
+
+                <i data-lucide="layout-dashboard"></i>
+
+                <span>
+
+                    Dashboard
+
+                </span>
+
+            </a>
+
+            <a
+                href="prompts.html"
+                class="nav-link">
+
+                <i data-lucide="library"></i>
+
+                <span>
+
+                    All Prompts
+
+                </span>
+
+            </a>
+
+            <a
+                href="favorites.html"
+                class="nav-link active"
+                aria-current="page">
+
+                <i data-lucide="star"></i>
+
+                <span>
+
+                    Favorites
+
+                </span>
+
+            </a>
+
+            <a
+                href="categories.html"
+                class="nav-link">
+
+                <i data-lucide="tag"></i>
+
+                <span>
+
+                    Categories
+
+                </span>
+
+            </a>
+
+            <a
+                href="statistics.html"
+                class="nav-link">
+
+                <i data-lucide="bar-chart-3"></i>
+
+                <span>
+
+                    Statistics
+
+                </span>
+
+            </a>
+
+            <a
+                href="settings.html"
+                class="nav-link">
+
+                <i data-lucide="settings"></i>
+
+                <span>
+
+                    Settings
+
+                </span>
+
+            </a>
+
+            <a
+                href="about.html"
+                class="nav-link">
+
+                <i data-lucide="info"></i>
+
+                <span>
+
+                    About
+
+                </span>
+
+            </a>
+
+        </nav>
+
+        <!-- Sidebar Footer -->
+
+        <div class="sidebar-footer">
+
+            <small>
+
+                Storage Usage
+
+            </small>
+
+            <div
+                class="storage-bar"
+                aria-label="Storage Usage">
+
+                <div
+                    class="storage-fill"
+                    style="width:42%;">
+
+                </div>
+
+            </div>
+
+            <p>
+
+                42 MB Used
+
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+
+    <main
+        id="mainContent"
+        class="main">
+
+           <!-- ==========================================
+             HEADER
+        =========================================== -->
+
+        <header class="header">
+
+            <button
+                id="menuBtn"
+                class="icon-btn menu-btn"
+                type="button"
+                aria-label="Open Sidebar">
+
+                <i data-lucide="menu"></i>
+
+            </button>
+
+            <div class="search-box">
+
+                <i data-lucide="search"></i>
+
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Search favorite prompts..."
+                    autocomplete="off">
+
+            </div>
+
+            <div class="header-actions">
+
+                <button
+                    id="themeToggle"
+                    class="icon-btn"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                    <i data-lucide="moon"></i>
+
+                </button>
+
+                <button
+                    id="notificationBtn"
+                    class="icon-btn"
+                    type="button"
+                    aria-label="Notifications">
+
+                    <i data-lucide="bell"></i>
+
+                </button>
+
+                <button
+                    class="avatar"
+                    type="button"
+                    aria-label="User Profile">
+
+                    AK
+
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- ==========================================
+             FAVORITES DASHBOARD
+        =========================================== -->
+
+        <section class="dashboard">
+
+            <!-- Hero -->
+
+            <section class="hero">
+
+                <div>
+
+                    <h1>
+
+                        ⭐ Favorite Prompts
+
+                    </h1>
+
+                    <p>
+
+                        Quickly access your most important AI prompts in one place.
+
+                    </p>
+
+                </div>
+
+                <button
+                    id="newPromptBtn"
+                    class="primary-btn"
+                    type="button">
+
+                    <i data-lucide="plus"></i>
+
+                    <span>
+
+                        New Prompt
+
+                    </span>
+
+                </button>
+
+            </section>
+
+            <!-- Statistics -->
+
+            <section
+                class="stats-grid"
+                aria-label="Favorite Statistics">
+
+                <article class="stat-card">
+
+                    <i data-lucide="star"></i>
+
+                    <h2 id="favoriteCount">
+
+                        0
+
+                    </h2>
+
+                    <p>
+
+                        Favorite Prompts
+
+                    </p>
+
+                </article>
+
+                <article class="stat-card">
+
+                    <i data-lucide="folder"></i>
+
+                    <h2 id="favoriteCategories">
+
+                        0
+
+                    </h2>
+
+                    <p>
+
+                        Categories
+
+                    </p>
+
+                </article>
+
+                <article class="stat-card">
+
+                    <i data-lucide="bot"></i>
+
+                    <h2 id="favoriteModels">
+
+                        0
+
+                    </h2>
+
+                    <p>
+
+                        AI Models
+
+                    </p>
+
+                </article>
+
+                <article class="stat-card">
+
+                    <i data-lucide="clock-3"></i>
+
+                    <h2 id="recentFavorites">
+
+                        0
+
+                    </h2>
+
+                    <p>
+
+                        Recently Added
+
+                    </p>
+
+                </article>
+
+            </section>
+
+            <!-- Favorite Prompt List -->
+
+            <section class="section">
+
+                <div class="section-title">
+
+                    <h2>
+
+                        My Favorite Prompts
+
+                    </h2>
+
+                    <span>
+
+                        Your starred prompt collection
+
+                    </span>
+
+                </div>
+
+                <!-- Filter Toolbar -->
+
+                <div class="filter-bar">
+
+                    <button
+                        id="filterAll"
+                        class="filter-btn active"
+                        type="button">
+
+                        All
+
+                    </button>
+
+                    <button
+                        id="filterPinned"
+                        class="filter-btn"
+                        type="button">
+
+                        📌 Pinned
+
+                    </button>
+
+                    <select id="categoryFilter">
+
+                        <option value="">
+
+                            All Categories
+
+                        </option>
+
+                    </select>
+
+                    <select id="modelFilter">
+
+                        <option value="">
+
+                            All Models
+
+                        </option>
+
+                    </select>
+
+                    <select id="sortFilter">
+
+                        <option value="newest">
+
+                            Newest
+
+                        </option>
+
+                        <option value="oldest">
+
+                            Oldest
+
+                        </option>
+
+                        <option value="az">
+
+                            A → Z
+
+                        </option>
+
+                        <option value="za">
+
+                            Z → A
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- Active Filter Chips -->
+
+                <div
+                    id="activeFilters"
+                    class="active-filters">
+
+                </div>    
+                
+                                <!-- ==========================================
+                     BULK ACTION BAR
+                =========================================== -->
+
+                <div class="bulk-actions">
+
+                    <button
+                        id="selectAllBtn"
+                        class="secondary-btn"
+                        type="button">
+
+                        <i data-lucide="check-square"></i>
+
+                        <span>
+
+                            Select All
+
+                        </span>
+
+                    </button>
+
+                    <button
+                        id="unfavoriteSelectedBtn"
+                        class="secondary-btn"
+                        type="button">
+
+                        <i data-lucide="star-off"></i>
+
+                        <span>
+
+                            Remove Favorite
+
+                        </span>
+
+                    </button>
+
+                    <button
+                        id="deleteSelectedBtn"
+                        class="danger-btn"
+                        type="button">
+
+                        <i data-lucide="trash-2"></i>
+
+                        <span>
+
+                            Delete Selected
+
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <!-- ==========================================
+                     FAVORITES GRID
+                =========================================== -->
+
+                <div
+                    id="promptGrid"
+                    class="prompt-grid">
+
+                    <!--
+                        Favorite prompt cards
+                        are rendered dynamically
+                        by ui.js
+                    -->
+
+                </div>
+
+                <!-- ==========================================
+                     LOADING STATE
+                =========================================== -->
+
+                <div
+                    id="loadingState"
+                    class="loading-state hidden">
+
+                    <div class="spinner"></div>
+
+                    <p>
+
+                        Loading favorite prompts...
+
+                    </p>
+
+                </div>
+
+                <!-- ==========================================
+                     EMPTY STATE
+                =========================================== -->
+
+                <div
+                    id="emptyState"
+                    class="empty-state hidden">
+
+                    <i data-lucide="star-off"></i>
+
+                    <h2>
+
+                        No Favorite Prompts Yet
+
+                    </h2>
+
+                    <p>
+
+                        Star your best prompts to access them quickly from this page.
+
+                    </p>
+
+                    <button
+                        id="browsePromptsBtn"
+                        class="primary-btn"
+                        type="button">
+
+                        <i data-lucide="library"></i>
+
+                        <span>
+
+                            Browse Prompts
+
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <!-- ==========================================
+                     PAGINATION
+                =========================================== -->
+
+                <nav
+                    class="pagination"
+                    aria-label="Favorites Pagination">
+
+                    <button
+                        id="prevPageBtn"
+                        class="page-btn"
+                        type="button">
+
+                        <i data-lucide="chevron-left"></i>
+
+                    </button>
+
+                    <span
+                        id="pageInfo"
+                        class="page-info">
+
+                        Page 1 of 1
+
+                    </span>
+
+                    <button
+                        id="nextPageBtn"
+                        class="page-btn"
+                        type="button">
+
+                        <i data-lucide="chevron-right"></i>
+
+                    </button>
+
+                </nav>
+
+            </section>
+
+        </section>
+
+                <!-- ==========================================
+             FOOTER
+        =========================================== -->
+
+        <footer class="footer">
+
+            <p>
+
+                © 2026 <strong>PromptVault</strong>
+
+                <span>|</span>
+
+                Built with HTML, CSS & JavaScript
+
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- ==========================================
+         ADD / EDIT PROMPT MODAL
+    =========================================== -->
+
+    <div
+        id="promptModal"
+        class="modal-overlay hidden"
+        aria-hidden="true">
+
+        <div
+            class="modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle">
+
+            <!-- Modal Header -->
+
+            <div class="modal-header">
+
+                <h2 id="modalTitle">
+
+                    New Prompt
+
+                </h2>
+
+                <button
+                    id="closeModal"
+                    class="modal-close"
+                    type="button"
+                    aria-label="Close Modal">
+
+                    <i data-lucide="x"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Modal Body -->
+
+            <div class="modal-body">
+
+                <form
+                    id="promptForm"
+                    class="prompt-form"
+                    autocomplete="off">
+
+                    <!-- Prompt Title -->
+
+                    <div class="form-group">
+
+                        <label for="promptTitle">
+
+                            Prompt Title
+
+                        </label>
+
+                        <input
+                            id="promptTitle"
+                            name="title"
+                            type="text"
+                            maxlength="100"
+                            placeholder="Example: Instagram Caption Generator"
+                            required>
+
+                    </div>
+
+                    <!-- Prompt -->
+
+                    <div class="form-group">
+
+                        <label for="promptText">
+
+                            AI Prompt
+
+                        </label>
+
+                        <textarea
+                            id="promptText"
+                            name="prompt"
+                            maxlength="5000"
+                            placeholder="Write your AI prompt here..."
+                            required></textarea>
+
+                        <div
+                            id="characterCount"
+                            class="character-count">
+
+                            0 / 5000
+
+                        </div>
+
+                    </div>
+
+                    <!-- Category & Model -->
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="promptCategory">
+
+                                Category
+
+                            </label>
+
+                            <input
+                                id="promptCategory"
+                                name="category"
+                                type="text"
+                                placeholder="Marketing">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="promptModel">
+
+                                AI Model
+
+                            </label>
+
+                            <select
+                                id="promptModel"
+                                name="model">
+
+                                <option value="ChatGPT">
+
+                                    ChatGPT
+
+                                </option>
+
+                                <option value="Claude">
+
+                                    Claude
+
+                                </option>
+
+                                <option value="Gemini">
+
+                                    Gemini
+
+                                </option>
+
+                                <option value="Copilot">
+
+                                    Copilot
+
+                                </option>
+
+                                <option value="Perplexity">
+
+                                    Perplexity
+
+                                </option>
+
+                                <option value="DeepSeek">
+
+                                    DeepSeek
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Tags -->
+
+                    <div class="form-group">
+
+                        <label for="promptTags">
+
+                            Tags
+
+                        </label>
+
+                        <input
+                            id="promptTags"
+                            name="tags"
+                            type="text"
+                            placeholder="marketing, instagram, copywriting">
+
+                        <small>
+
+                            Separate multiple tags with commas.
+
+                        </small>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- Modal Footer -->
+
+            <div class="modal-footer">
+
+                <button
+                    id="cancelModal"
+                    class="secondary-btn"
+                    type="button">
+
+                    Cancel
+
+                </button>
+
+                <button
+                    id="savePrompt"
+                    class="primary-modal-btn"
+                    type="submit"
+                    form="promptForm">
+
+                    Save Prompt
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================================
+         TOAST CONTAINER
+    =========================================== -->
+
+    <div
+        id="toast-container"
+        class="toast-container"
+        aria-live="polite"
+        aria-atomic="true">
+
+    </div>
+        <!-- ==========================================
+         JAVASCRIPT FILES
+    =========================================== -->
+
+    <!-- LocalStorage Manager -->
+
+    <script src="js/storage.js"></script>
+
+    <!-- Theme Manager -->
+
+    <script src="js/theme.js"></script>
+
+    <!-- User Interface -->
+
+    <script src="js/ui.js"></script>
+
+    <!-- Main Application -->
+
+    <script src="js/app.js"></script>
+
+    <!-- ==========================================
+         PAGE INITIALIZATION
+    =========================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            if (typeof lucide !== "undefined") {
+
+                lucide.createIcons();
+
+            }
+
+            /* ===============================
+               Favorites Page
+            =============================== */
+
+            if (typeof UI !== "undefined") {
+
+                UI.currentFilter = "favorites";
+
+                if (typeof UI.refresh === "function") {
+
+                    UI.refresh();
+
+                }
+
+            }
+
+            console.log("⭐ Favorites Page Loaded");
+
+        });
+
+    </script>
+
+</body>
+
+</html>

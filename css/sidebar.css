@@ -1,0 +1,732 @@
+/* ==========================================
+   PROMPTVAULT
+   sidebar.css
+   Part 1
+   Sidebar Layout & Navigation
+========================================== */
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar {
+
+    width: var(--sidebar-width);
+
+    height: 100vh;
+
+    position: sticky;
+
+    top: 0;
+
+    left: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    background: var(--card);
+
+    border-right: 1px solid var(--border);
+
+    padding: 24px;
+
+    overflow-y: auto;
+
+    overflow-x: hidden;
+
+    transition: var(--transition);
+
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 42px;
+
+    text-decoration: none;
+
+}
+
+.logo-icon {
+
+    width: 50px;
+
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 16px;
+
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--primary-dark)
+    );
+
+    color: #fff;
+
+    font-size: 1.2rem;
+
+    font-weight: 700;
+
+    box-shadow: var(--shadow);
+
+    transition: var(--transition);
+
+}
+
+.logo:hover .logo-icon {
+
+    transform: rotate(-8deg) scale(1.06);
+
+}
+
+.logo-text {
+
+    min-width: 0;
+
+}
+
+.logo-text h2 {
+
+    margin: 0;
+
+    font-size: 1.25rem;
+
+    font-weight: 700;
+
+    color: var(--text);
+
+}
+
+.logo-text p {
+
+    margin-top: 4px;
+
+    font-size: .85rem;
+
+    color: var(--text-light);
+
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+.sidebar nav {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    flex: 1;
+
+}
+
+.sidebar nav a {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 14px 16px;
+
+    border-radius: 14px;
+
+    color: var(--text-light);
+
+    text-decoration: none;
+
+    font-size: .95rem;
+
+    font-weight: 500;
+
+    transition: var(--transition);
+
+}
+
+.sidebar nav a svg {
+
+    width: 20px;
+
+    height: 20px;
+
+    flex-shrink: 0;
+
+    transition: transform .25s ease;
+
+}
+
+.sidebar nav a span {
+
+    white-space: nowrap;
+
+}
+
+/* ==========================================
+   HOVER
+========================================== */
+
+.sidebar nav a:hover {
+
+    background: var(--primary-light);
+
+    color: var(--primary);
+
+    transform: translateX(4px);
+
+}
+
+.sidebar nav a:hover svg {
+
+    transform: scale(1.1);
+
+}
+
+/* ==========================================
+   ACTIVE
+========================================== */
+
+.sidebar nav a.active {
+
+    background: var(--primary);
+
+    color: #fff;
+
+    box-shadow: var(--shadow);
+
+}
+
+.sidebar nav a.active svg {
+
+    stroke: currentColor;
+
+}
+
+/* ==========================================
+   DIVIDER
+========================================== */
+
+.sidebar hr {
+
+    border: none;
+
+    border-top: 1px solid var(--border);
+
+    margin: 22px 0;
+
+}
+/* ==========================================
+   SIDEBAR FOOTER
+========================================== */
+
+.sidebar-footer {
+
+    padding-top: 24px;
+
+    border-top: 1px solid var(--border);
+
+}
+
+.sidebar-footer small {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    font-size: .85rem;
+
+    color: var(--text-light);
+
+    font-weight: 500;
+
+}
+
+.sidebar-footer p {
+
+    margin-top: 12px;
+
+    font-size: .85rem;
+
+    color: var(--text-light);
+
+}
+
+/* ==========================================
+   STORAGE BAR
+========================================== */
+
+.storage-bar {
+
+    width: 100%;
+
+    height: 10px;
+
+    overflow: hidden;
+
+    border-radius: 999px;
+
+    background: var(--bg);
+
+    border: 1px solid var(--border);
+
+}
+
+.storage-fill {
+
+    height: 100%;
+
+    border-radius: inherit;
+
+    background: linear-gradient(
+        90deg,
+        var(--primary),
+        var(--primary-dark)
+    );
+
+    transition: width .4s ease;
+
+}
+
+/* ==========================================
+   UPGRADE CARD
+========================================== */
+
+.upgrade-card {
+
+    margin-top: 22px;
+
+    padding: 20px;
+
+    border-radius: var(--radius);
+
+    background: var(--bg);
+
+    border: 1px solid var(--border);
+
+    text-align: center;
+
+    transition: var(--transition);
+
+}
+
+.upgrade-card:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: var(--shadow-sm);
+
+}
+
+.upgrade-card h4 {
+
+    margin-bottom: 8px;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+    color: var(--text);
+
+}
+
+.upgrade-card p {
+
+    margin-bottom: 18px;
+
+    font-size: .9rem;
+
+    line-height: 1.6;
+
+    color: var(--text-light);
+
+}
+
+.upgrade-card button {
+
+    width: 100%;
+
+    padding: 12px 16px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: var(--primary);
+
+    color: #fff;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: var(--transition);
+
+}
+
+.upgrade-card button:hover {
+
+    background: var(--primary-dark);
+
+    transform: translateY(-2px);
+
+}
+
+/* ==========================================
+   COLLAPSED SIDEBAR
+========================================== */
+
+.sidebar.collapsed {
+
+    width: 88px;
+
+    padding: 20px 16px;
+
+}
+
+.sidebar.collapsed .logo {
+
+    justify-content: center;
+
+}
+
+.sidebar.collapsed .logo-text {
+
+    display: none;
+
+}
+
+.sidebar.collapsed nav a {
+
+    justify-content: center;
+
+    padding: 14px;
+
+}
+
+.sidebar.collapsed nav a span {
+
+    display: none;
+
+}
+
+.sidebar.collapsed .sidebar-footer {
+
+    display: none;
+
+}
+
+.sidebar.collapsed .upgrade-card {
+
+    display: none;
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+.sidebar::-webkit-scrollbar {
+
+    width: 6px;
+
+}
+
+.sidebar::-webkit-scrollbar-track {
+
+    background: transparent;
+
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+
+    background: var(--border);
+
+    border-radius: 999px;
+
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+
+    background: var(--text-light);
+
+}
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.sidebar nav a:focus-visible,
+
+.upgrade-card button:focus-visible {
+
+    outline: 2px solid var(--primary);
+
+    outline-offset: 3px;
+
+}
+
+/* ==========================================
+   MOBILE SIDEBAR
+========================================== */
+
+@media (max-width: 992px) {
+
+    .sidebar {
+
+        position: fixed;
+
+        top: 0;
+
+        left: -100%;
+
+        width: 290px;
+
+        height: 100vh;
+
+        z-index: 1000;
+
+        box-shadow: var(--shadow-lg);
+
+        transition: left .3s ease;
+
+    }
+
+    .sidebar.show {
+
+        left: 0;
+
+    }
+
+    .sidebar.collapsed {
+
+        width: 290px;
+
+        padding: 24px;
+
+    }
+
+    .sidebar.collapsed .logo {
+
+        justify-content: flex-start;
+
+    }
+
+    .sidebar.collapsed .logo-text {
+
+        display: block;
+
+    }
+
+    .sidebar.collapsed nav a {
+
+        justify-content: flex-start;
+
+        padding: 14px 16px;
+
+    }
+
+    .sidebar.collapsed nav a span {
+
+        display: inline;
+
+    }
+
+    .sidebar.collapsed .sidebar-footer {
+
+        display: block;
+
+    }
+
+    .sidebar.collapsed .upgrade-card {
+
+        display: block;
+
+    }
+
+}
+
+/* ==========================================
+   SMALL DEVICES
+========================================== */
+
+@media (max-width: 576px) {
+
+    .sidebar {
+
+        width: 100%;
+
+        padding: 20px;
+
+    }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sidebar,
+
+    .sidebar *,
+
+    .logo-icon,
+
+    .storage-fill {
+
+        transition: none !important;
+
+        animation: none !important;
+
+    }
+
+}
+
+/* ==========================================
+   DISABLED STATE
+========================================== */
+
+.sidebar nav a.disabled {
+
+    opacity: .45;
+
+    cursor: not-allowed;
+
+    pointer-events: none;
+
+}
+
+/* ==========================================
+   BADGES
+========================================== */
+
+.sidebar .nav-badge {
+
+    margin-left: auto;
+
+    min-width: 22px;
+
+    height: 22px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0 8px;
+
+    border-radius: 999px;
+
+    background: var(--primary);
+
+    color: #fff;
+
+    font-size: .72rem;
+
+    font-weight: 700;
+
+}
+
+.sidebar nav a.active .nav-badge {
+
+    background: rgba(255,255,255,.2);
+
+}
+
+/* ==========================================
+   ACTIVE INDICATOR
+========================================== */
+
+.sidebar nav a {
+
+    position: relative;
+
+}
+
+.sidebar nav a.active::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: -24px;
+
+    top: 12px;
+
+    bottom: 12px;
+
+    width: 4px;
+
+    border-radius: 999px;
+
+    background: var(--primary);
+
+}
+
+/* ==========================================
+   LOGO SELECTION
+========================================== */
+
+.logo,
+
+.sidebar nav a,
+
+.upgrade-card button {
+
+    user-select: none;
+
+}
+
+/* ==========================================
+   ICON SMOOTHNESS
+========================================== */
+
+.sidebar svg {
+
+    stroke-width: 2;
+
+    transition: transform .25s ease;
+
+}
+
+/* ==========================================
+   PRINT
+========================================== */
+
+@media print {
+
+    .sidebar {
+
+        display: none;
+
+    }
+
+}
+
+/* ==========================================
+   END OF FILE
+========================================== */

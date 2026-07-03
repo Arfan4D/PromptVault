@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="About PromptVault - AI Prompt Organizer">
+
+    <meta name="author" content="Arfan Khan">
+
+    <title>About | PromptVault</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ==========================================
+         SIDEBAR
+    =========================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">PV</div>
+
+            <div class="logo-text">
+
+                <h2>PromptVault</h2>
+                <p>AI Prompt Organizer</p>
+
+            </div>
+
+        </a>
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-link">
+
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+
+            </a>
+
+            <a href="prompts.html" class="nav-link">
+
+                <i data-lucide="library"></i>
+                <span>All Prompts</span>
+
+            </a>
+
+            <a href="favorites.html" class="nav-link">
+
+                <i data-lucide="star"></i>
+                <span>Favorites</span>
+
+            </a>
+
+            <a href="categories.html" class="nav-link">
+
+                <i data-lucide="tag"></i>
+                <span>Categories</span>
+
+            </a>
+
+            <a href="statistics.html" class="nav-link">
+
+                <i data-lucide="bar-chart-3"></i>
+                <span>Statistics</span>
+
+            </a>
+
+            <a href="about.html" class="nav-link active">
+
+                <i data-lucide="info"></i>
+                <span>About</span>
+
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- ==========================================
+         MAIN START
+    =========================================== -->
+
+    <main class="main">
+
+         <!-- ==========================================
+             HEADER
+        =========================================== -->
+
+        <header class="header">
+
+            <button
+                id="menuBtn"
+                class="icon-btn menu-btn"
+                type="button"
+                aria-label="Open Sidebar">
+
+                <i data-lucide="menu"></i>
+
+            </button>
+
+            <div class="header-title">
+
+                <h1>
+
+                    About PromptVault
+
+                </h1>
+
+                <p>
+
+                    Learn more about this project and its purpose
+
+                </p>
+
+            </div>
+
+            <div class="header-actions">
+
+                <button
+                    id="themeToggle"
+                    class="icon-btn"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                    <i data-lucide="moon"></i>
+
+                </button>
+
+                <button
+                    class="icon-btn"
+                    type="button"
+                    aria-label="Notifications">
+
+                    <i data-lucide="bell"></i>
+
+                </button>
+
+                <button
+                    class="avatar"
+                    type="button"
+                    aria-label="User Profile">
+
+                    AK
+
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- ==========================================
+             ABOUT CONTENT
+        =========================================== -->
+
+        <section class="dashboard">
+
+            <!-- HERO SECTION -->
+
+            <section class="hero">
+
+                <div>
+
+                    <h1>
+
+                        🚀 PromptVault
+
+                    </h1>
+
+                    <p>
+
+                        A modern AI prompt organizer built to help users save, manage, and reuse prompts efficiently.
+
+                    </p>
+
+                </div>
+
+                <button
+                    class="primary-btn"
+                    onclick="window.location.href='prompts.html'">
+
+                    View Prompts
+
+                </button>
+
+            </section>
+
+            <!-- ==========================================
+                 PROJECT INFO
+            =========================================== -->
+
+            <section class="section">
+
+                <div class="section-title">
+
+                    <h2>
+
+                        Project Overview
+
+                    </h2>
+
+                    <span>
+
+                        Why PromptVault exists
+
+                    </span>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+
+                        <i data-lucide="lightbulb"></i>
+
+                        <h2>
+
+                            Idea
+
+                        </h2>
+
+                        <p>
+
+                            Built to solve the problem of losing or repeating AI prompts.
+
+                        </p>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <i data-lucide="target"></i>
+
+                        <h2>
+
+                            Goal
+
+                        </h2>
+
+                        <p>
+
+                            Help users organize prompts in one central place.
+
+                        </p>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <i data-lucide="layers"></i>
+
+                        <h2>
+
+                            Design
+
+                        </h2>
+
+                        <p>
+
+                            Minimal, fast, and user-friendly interface.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+            
+             <!-- ==========================================
+                 FEATURES SECTION
+            =========================================== -->
+
+            <section class="section">
+
+                <div class="section-title">
+
+                    <h2>
+
+                        Key Features
+
+                    </h2>
+
+                    <span>
+
+                        What makes PromptVault useful
+
+                    </span>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+
+                        <i data-lucide="save"></i>
+
+                        <h2>
+
+                            Save Prompts
+
+                        </h2>
+
+                        <p>
+
+                            Store all your AI prompts in one place securely.
+
+                        </p>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <i data-lucide="search"></i>
+
+                        <h2>
+
+                            Search Fast
+
+                        </h2>
+
+                        <p>
+
+                            Quickly find prompts using keywords and filters.
+
+                        </p>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <i data-lucide="filter"></i>
+
+                        <h2>
+
+                            Smart Filters
+
+                        </h2>
+
+                        <p>
+
+                            Filter by category, model, favorites, and more.
+
+                        </p>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <i data-lucide="star"></i>
+
+                        <h2>
+
+                            Favorites
+
+                        </h2>
+
+                        <p>
+
+                            Mark important prompts for quick access.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- ==========================================
+                 DEVELOPER SECTION
+            =========================================== -->
+
+            <section class="section">
+
+                <div class="section-title">
+
+                    <h2>
+
+                        Developer
+
+                    </h2>
+
+                    <span>
+
+                        Built with passion
+
+                    </span>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+
+                        <i data-lucide="user"></i>
+
+                        <h2>
+
+                            Arfan Khan
+
+                        </h2>
+
+                        <p>
+
+                            Frontend Developer & UI Designer
+
+                        </p>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <i data-lucide="code"></i>
+
+                        <h2>
+
+                            Tech Stack
+
+                        </h2>
+
+                        <p>
+
+                            HTML, CSS, JavaScript (Vanilla)
+
+                        </p>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <i data-lucide="rocket"></i>
+
+                        <h2>
+
+                            Vision
+
+                        </h2>
+
+                        <p>
+
+                            Build powerful yet simple productivity tools for everyone.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </section>
+
+        <!-- ==========================================
+             FOOTER
+        =========================================== -->
+
+        <footer class="footer">
+
+            <p>
+
+                © 2026 <strong>PromptVault</strong>
+
+                <span>|</span>
+
+                All Rights Reserved
+
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- ==========================================
+     SCRIPTS
+========================================== -->
+
+<script src="js/storage.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+
+<script>
+
+    document.addEventListener("DOMContentLoaded", () => {
+
+        if (typeof lucide !== "undefined") {
+
+            lucide.createIcons();
+
+        }
+
+    });
+
+</script>
+
+</body>
+</html>           

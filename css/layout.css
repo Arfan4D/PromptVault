@@ -1,0 +1,645 @@
+/* ==========================================
+   PROMPTVAULT
+   layout.css
+   Part 1
+   Application Layout
+========================================== */
+
+/* ==========================================
+   APP
+========================================== */
+
+.app {
+
+    display: grid;
+
+    grid-template-columns: var(--sidebar-width) 1fr;
+
+    min-height: 100vh;
+
+    background: var(--bg);
+
+    color: var(--text);
+
+}
+
+/* ==========================================
+   MAIN
+========================================== */
+
+.main {
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: 100vh;
+
+    background: var(--bg);
+
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.header {
+
+    height: var(--header-height);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 40px;
+
+    background: var(--surface);
+
+    border-bottom: 1px solid var(--border);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 50;
+
+}
+
+/* ==========================================
+   DASHBOARD CONTENT
+========================================== */
+
+.dashboard {
+
+    flex: 1;
+
+    padding: 40px;
+
+    background: var(--bg);
+
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 2rem;
+
+    margin-bottom: 40px;
+
+    flex-wrap: wrap;
+
+}
+
+.hero h1 {
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+    color: var(--text);
+
+}
+
+.hero p {
+
+    margin-top: 8px;
+
+    color: var(--text-light);
+
+    max-width: 650px;
+
+}
+
+/* ==========================================
+   PRIMARY BUTTON
+========================================== */
+
+.primary-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 14px 22px;
+
+    border: none;
+
+    border-radius: var(--radius);
+
+    background: var(--primary);
+
+    color: #fff;
+
+    cursor: pointer;
+
+    transition: var(--transition);
+
+    box-shadow: var(--shadow);
+
+}
+
+.primary-btn:hover {
+
+    background: var(--primary-dark);
+
+    transform: translateY(-2px);
+
+}
+
+/* ==========================================
+   SECTION
+========================================== */
+
+.section {
+
+    margin-top: 50px;
+
+}
+
+.section-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+
+}
+
+.section-title h2 {
+
+    font-size: 1.3rem;
+
+    color: var(--text);
+
+}
+
+.section-title a {
+
+    color: var(--primary);
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+}
+
+.section-title a:hover {
+
+    text-decoration: underline;
+
+}
+
+/* ==========================================
+   STATISTICS GRID
+========================================== */
+
+.stats-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 24px;
+
+}
+
+.stat-card {
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    padding: 30px;
+
+    box-shadow: var(--shadow-sm);
+
+    transition: var(--transition);
+
+}
+
+.stat-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: var(--shadow);
+
+}
+
+.stat-card svg {
+
+    width: 30px;
+
+    height: 30px;
+
+    color: var(--primary);
+
+}
+
+.stat-card h2 {
+
+    margin: 18px 0 6px;
+
+    font-size: 2rem;
+
+    color: var(--text);
+
+}
+
+.stat-card p {
+
+    color: var(--text-light);
+
+}
+
+/* ==========================================
+   PROMPT GRID
+========================================== */
+
+.prompt-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+}
+
+/* ==========================================
+   PROMPT CARD
+========================================== */
+
+.prompt-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    padding: 25px;
+
+    min-height: 240px;
+
+    box-shadow: var(--shadow-sm);
+
+    transition: var(--transition);
+
+}
+
+.prompt-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: var(--shadow);
+
+}
+
+.prompt-card h3 {
+
+    margin: 18px 0 12px;
+
+    color: var(--text);
+
+    font-size: 1.15rem;
+
+    line-height: 1.4;
+
+}
+
+.prompt-card p {
+
+    flex: 1;
+
+    margin-bottom: 18px;
+
+    color: var(--text-light);
+
+    line-height: 1.7;
+
+}
+
+/* ==========================================
+   BADGE
+========================================== */
+
+.badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 6px 12px;
+
+    border-radius: 999px;
+
+    background: var(--primary-light);
+
+    color: var(--primary);
+
+    font-size: .8rem;
+
+    font-weight: 600;
+
+}
+
+/* ==========================================
+   TAGS
+========================================== */
+
+.tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+}
+
+.tags span {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 6px 10px;
+
+    border-radius: 20px;
+
+    background: var(--bg);
+
+    color: var(--text);
+
+    font-size: .8rem;
+
+    border: 1px solid var(--border);
+
+}
+
+/* ==========================================
+   CARD FOOTER
+========================================== */
+
+.card-footer {
+
+    margin-top: 24px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+.card-footer small {
+
+    color: var(--text-light);
+
+}
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.actions button {
+
+    width: 38px;
+
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: var(--bg);
+
+    color: var(--text);
+
+    border: 1px solid var(--border);
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: var(--transition);
+
+}
+
+.actions button:hover {
+
+    background: var(--primary);
+
+    border-color: var(--primary);
+
+    color: #fff;
+
+}
+
+.actions button svg {
+
+    width: 18px;
+
+    height: 18px;
+
+}
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.empty-state {
+
+    width: 100%;
+
+    padding: 80px 20px;
+
+    text-align: center;
+
+    color: var(--text-light);
+
+}
+
+.empty-state svg {
+
+    width: 64px;
+
+    height: 64px;
+
+    margin-bottom: 20px;
+
+    color: var(--primary);
+
+}
+
+.empty-state h2 {
+
+    margin-bottom: 10px;
+
+    color: var(--text);
+
+}
+
+.empty-state p {
+
+    margin-bottom: 24px;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer {
+
+    text-align: center;
+
+    padding: 25px;
+
+    background: var(--surface);
+
+    border-top: 1px solid var(--border);
+
+    color: var(--text-light);
+
+}
+
+/* ==========================================
+   GLOBAL THEME SUPPORT
+========================================== */
+
+body {
+
+    background: var(--bg);
+
+    color: var(--text);
+
+}
+
+a {
+
+    color: inherit;
+
+}
+
+button,
+input,
+textarea,
+select {
+
+    font: inherit;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .stats-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .app {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .header {
+
+        padding: 0 20px;
+
+    }
+
+    .dashboard {
+
+        padding: 24px;
+
+    }
+
+    .prompt-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .stats-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .section-title {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+}

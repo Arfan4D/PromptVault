@@ -1,0 +1,751 @@
+/* ==========================================
+   PROMPTVAULT
+   statistics.css
+   Part 1
+========================================== */
+
+/* ==========================================
+   PAGE HERO
+========================================== */
+
+.statistics-hero {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 2rem;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 2.5rem;
+
+}
+
+.statistics-hero h1 {
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+    color: var(--text);
+
+}
+
+.statistics-hero p {
+
+    margin-top: .5rem;
+
+    max-width: 650px;
+
+    color: var(--text-light);
+
+    line-height: 1.7;
+
+}
+
+/* ==========================================
+   OVERVIEW CARDS
+========================================== */
+
+.stats-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 24px;
+
+    margin-bottom: 40px;
+
+}
+
+.stat-card {
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    padding: 26px;
+
+    box-shadow: var(--shadow-sm);
+
+    transition: var(--transition);
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.stat-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: var(--shadow);
+
+}
+
+.stat-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+    width: 5px;
+
+    height: 100%;
+
+    background: var(--primary);
+
+}
+
+.stat-card svg {
+
+    width: 34px;
+
+    height: 34px;
+
+    color: var(--primary);
+
+    margin-bottom: 18px;
+
+}
+
+.stat-card h2 {
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+    color: var(--text);
+
+    margin-bottom: 6px;
+
+}
+
+.stat-card p {
+
+    color: var(--text-light);
+
+    font-size: .95rem;
+
+}
+
+/* ==========================================
+   SECTION TITLE
+========================================== */
+
+.section-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 24px;
+
+}
+
+.section-title h2 {
+
+    font-size: 1.35rem;
+
+    color: var(--text);
+
+}
+
+.section-title span {
+
+    color: var(--text-light);
+
+    font-size: .95rem;
+
+}
+
+/* ==========================================
+   ANALYTICS GRID
+========================================== */
+
+.analytics-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 24px;
+
+}
+
+.analytics-card {
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    padding: 24px;
+
+    box-shadow: var(--shadow-sm);
+
+    transition: var(--transition);
+
+}
+
+.analytics-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: var(--shadow);
+
+}
+
+.analytics-card h3 {
+
+    font-size: 1.15rem;
+
+    color: var(--text);
+
+    margin-bottom: 8px;
+
+}
+
+.analytics-card p {
+
+    color: var(--text-light);
+
+    margin-bottom: 18px;
+
+    line-height: 1.6;
+
+}
+
+/* ==========================================
+   CHART PLACEHOLDER
+========================================== */
+
+.chart-container {
+
+    width: 100%;
+
+    height: 220px;
+
+    border-radius: var(--radius-sm);
+
+    background: var(--bg);
+
+    border: 1px dashed var(--border);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    color: var(--text-light);
+
+    font-size: .95rem;
+
+}
+
+/* ==========================================
+   PROGRESS SECTION
+========================================== */
+
+.progress-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+}
+
+.progress-item {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+.progress-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.progress-header h4 {
+
+    font-size: .95rem;
+
+    color: var(--text);
+
+    font-weight: 600;
+
+}
+
+.progress-header span {
+
+    color: var(--text-light);
+
+    font-size: .85rem;
+
+}
+
+.progress-bar {
+
+    width: 100%;
+
+    height: 10px;
+
+    background: var(--bg);
+
+    border-radius: 999px;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border);
+
+}
+
+.progress-fill {
+
+    height: 100%;
+
+    border-radius: inherit;
+
+    background: linear-gradient(
+        90deg,
+        var(--primary),
+        var(--primary-dark)
+    );
+
+    transition: width .4s ease;
+
+}
+
+/* ==========================================
+   ANALYTICS TABLE
+========================================== */
+
+.analytics-table {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    margin-top: 1.5rem;
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    background: var(--card);
+
+}
+
+.analytics-table table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+.analytics-table th,
+.analytics-table td {
+
+    padding: 16px 20px;
+
+    text-align: left;
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+.analytics-table th {
+
+    background: var(--bg);
+
+    color: var(--text);
+
+    font-size: .9rem;
+
+    font-weight: 600;
+
+}
+
+.analytics-table td {
+
+    color: var(--text-light);
+
+    font-size: .9rem;
+
+}
+
+.analytics-table tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+.analytics-table tbody tr:hover {
+
+    background: rgba(79,70,229,.05);
+
+}
+
+/* ==========================================
+   ACTIVITY TIMELINE
+========================================== */
+
+.timeline {
+
+    position: relative;
+
+    margin-top: 2rem;
+
+    padding-left: 24px;
+
+}
+
+.timeline::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 7px;
+
+    top: 0;
+
+    bottom: 0;
+
+    width: 2px;
+
+    background: var(--border);
+
+}
+
+.timeline-item {
+
+    position: relative;
+
+    padding-bottom: 28px;
+
+}
+
+.timeline-item:last-child {
+
+    padding-bottom: 0;
+
+}
+
+.timeline-item::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: -21px;
+
+    top: 4px;
+
+    width: 14px;
+
+    height: 14px;
+
+    border-radius: 50%;
+
+    background: var(--primary);
+
+    border: 3px solid var(--card);
+
+}
+
+.timeline-item h4 {
+
+    color: var(--text);
+
+    font-size: .95rem;
+
+    margin-bottom: 4px;
+
+}
+
+.timeline-item p {
+
+    color: var(--text-light);
+
+    line-height: 1.6;
+
+    font-size: .9rem;
+
+}
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.empty-state {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+}
+
+.empty-state svg {
+
+    width: 70px;
+
+    height: 70px;
+
+    color: var(--primary);
+
+    margin-bottom: 18px;
+
+}
+
+.empty-state h3 {
+
+    color: var(--text);
+
+    margin-bottom: 10px;
+
+}
+
+.empty-state p {
+
+    color: var(--text-light);
+
+    max-width: 420px;
+
+    line-height: 1.7;
+
+}
+
+/* ==========================================
+   LOADING SKELETON
+========================================== */
+
+.skeleton {
+
+    background: linear-gradient(
+        90deg,
+        var(--bg) 25%,
+        var(--card) 50%,
+        var(--bg) 75%
+    );
+
+    background-size: 400% 100%;
+
+    animation: skeleton-loading 1.4s infinite;
+
+    border-radius: var(--radius-sm);
+
+}
+
+.skeleton-card {
+
+    height: 180px;
+
+    border-radius: var(--radius);
+
+}
+
+.skeleton-line {
+
+    height: 14px;
+
+    margin-bottom: 12px;
+
+}
+
+.skeleton-line.short {
+
+    width: 45%;
+
+}
+
+.skeleton-line.medium {
+
+    width: 70%;
+
+}
+
+.skeleton-line.long {
+
+    width: 100%;
+
+}
+
+@keyframes skeleton-loading {
+
+    0% {
+
+        background-position: 100% 50%;
+
+    }
+
+    100% {
+
+        background-position: 0 50%;
+
+    }
+
+}
+
+/* ==========================================
+   FADE IN ANIMATION
+========================================== */
+
+.fade-in {
+
+    animation: fadeIn .4s ease;
+
+}
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 992px) {
+
+    .analytics-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .statistics-hero {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .analytics-table {
+
+        font-size: .85rem;
+
+    }
+
+    .analytics-table th,
+    .analytics-table td {
+
+        padding: 12px;
+
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .stat-card {
+
+        padding: 20px;
+
+    }
+
+    .analytics-card {
+
+        padding: 20px;
+
+    }
+
+    .statistics-hero h1 {
+
+        font-size: 1.6rem;
+
+    }
+
+    .section-title {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+}
+
+/* ==========================================
+   PRINT
+========================================== */
+
+@media print {
+
+    .statistics-hero,
+    .analytics-card,
+    .stat-card,
+    .analytics-table {
+
+        box-shadow: none !important;
+
+    }
+
+    .analytics-table {
+
+        border: 1px solid #ccc;
+
+    }
+
+}

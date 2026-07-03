@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="PromptVault Settings Panel">
+
+    <meta name="author" content="Arfan Khan">
+
+    <title>Settings | PromptVault</title>
+
+    <!-- Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ==========================================
+         SIDEBAR
+    =========================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">PV</div>
+
+            <div class="logo-text">
+
+                <h2>PromptVault</h2>
+                <p>AI Prompt Organizer</p>
+
+            </div>
+
+        </a>
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-link">
+
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+
+            </a>
+
+            <a href="prompts.html" class="nav-link">
+
+                <i data-lucide="library"></i>
+                <span>All Prompts</span>
+
+            </a>
+
+            <a href="favorites.html" class="nav-link">
+
+                <i data-lucide="star"></i>
+                <span>Favorites</span>
+
+            </a>
+
+            <a href="categories.html" class="nav-link">
+
+                <i data-lucide="tag"></i>
+                <span>Categories</span>
+
+            </a>
+
+            <a href="statistics.html" class="nav-link">
+
+                <i data-lucide="bar-chart-3"></i>
+                <span>Statistics</span>
+
+            </a>
+
+            <a href="settings.html" class="nav-link active">
+
+                <i data-lucide="settings"></i>
+                <span>Settings</span>
+
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+
+            <small>Storage Usage</small>
+
+            <div class="storage-bar">
+                <div class="storage-fill" style="width:42%"></div>
+            </div>
+
+            <p>42 MB Used</p>
+
+        </div>
+
+    </aside>
+
+    <!-- ==========================================
+         MAIN
+    =========================================== -->
+
+    <main class="main">
+
+           <!-- ==========================================
+             HEADER
+        =========================================== -->
+
+        <header class="header">
+
+            <button
+                id="menuBtn"
+                class="icon-btn menu-btn"
+                type="button"
+                aria-label="Open Sidebar">
+
+                <i data-lucide="menu"></i>
+
+            </button>
+
+            <div class="header-title">
+
+                <h1>
+
+                    Settings
+
+                </h1>
+
+                <p>
+
+                    Manage your preferences and data
+
+                </p>
+
+            </div>
+
+            <div class="header-actions">
+
+                <button
+                    id="themeToggle"
+                    class="icon-btn"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                    <i data-lucide="moon"></i>
+
+                </button>
+
+                <button
+                    id="notificationBtn"
+                    class="icon-btn"
+                    type="button"
+                    aria-label="Notifications">
+
+                    <i data-lucide="bell"></i>
+
+                </button>
+
+                <button
+                    class="avatar"
+                    type="button"
+                    aria-label="User Profile">
+
+                    AK
+
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- ==========================================
+             SETTINGS DASHBOARD
+        =========================================== -->
+
+        <section class="dashboard">
+
+            <!-- Hero -->
+
+            <section class="hero">
+
+                <div>
+
+                    <h1>
+
+                        ⚙️ Settings Panel
+
+                    </h1>
+
+                    <p>
+
+                        Customize PromptVault experience, theme, and data controls.
+
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- ==========================================
+                 SETTINGS GRID
+            =========================================== -->
+
+            <section class="stats-grid">
+
+                <!-- Theme Settings -->
+
+                <article class="stat-card">
+
+                    <i data-lucide="moon"></i>
+
+                    <h2>
+
+                        Theme
+
+                    </h2>
+
+                    <p>
+
+                        Switch between light and dark mode
+
+                    </p>
+
+                    <button
+                        id="themeToggleLarge"
+                        class="primary-btn"
+                        type="button">
+
+                        Toggle Theme
+
+                    </button>
+
+                </article>
+
+                <!-- Export Data -->
+
+                <article class="stat-card">
+
+                    <i data-lucide="download"></i>
+
+                    <h2>
+
+                        Export Data
+
+                    </h2>
+
+                    <p>
+
+                        Download all your saved prompts
+
+                    </p>
+
+                    <button
+                        id="exportBtn"
+                        class="secondary-btn"
+                        type="button">
+
+                        Export
+
+                    </button>
+
+                </article>
+
+                <!-- Import Data -->
+
+                <article class="stat-card">
+
+                    <i data-lucide="upload"></i>
+
+                    <h2>
+
+                        Import Data
+
+                    </h2>
+
+                    <p>
+
+                        Restore prompts from a backup file
+
+                    </p>
+
+                    <input
+                        id="importFile"
+                        type="file"
+                        accept="application/json"
+                        hidden>
+
+                    <button
+                        id="importBtn"
+                        class="secondary-btn"
+                        type="button">
+
+                        Import
+
+                    </button>
+
+                </article>
+
+                <!-- Clear Data -->
+
+                <article class="stat-card danger">
+
+                    <i data-lucide="trash-2"></i>
+
+                    <h2>
+
+                        Clear Data
+
+                    </h2>
+
+                    <p>
+
+                        Permanently delete all saved prompts
+
+                    </p>
+
+                    <button
+                        id="clearDataBtn"
+                        class="danger-btn"
+                        type="button">
+
+                        Clear
+
+                    </button>
+
+                </article>
+
+            </section>
+
+            <!-- Preferences Section -->
+
+            <section class="section">
+
+                <div class="section-title">
+
+                    <h2>
+
+                        Preferences
+
+                    </h2>
+
+                    <span>
+
+                        App behavior settings
+
+                    </span>
+
+                </div>
+
+                <div class="preferences-grid">
+
+                    <div class="preference-item">
+
+                        <label>
+
+                            Auto Save Prompts
+
+                        </label>
+
+                        <p>
+
+                            Automatically save changes while editing prompts
+
+                        </p>
+
+                        <input type="checkbox" checked>
+
+                    </div>
+
+                    <div class="preference-item">
+
+                        <label>
+
+                            Show Toast Notifications
+
+                        </label>
+
+                        <p>
+
+                            Enable feedback messages after actions
+
+                        </p>
+
+                        <input type="checkbox" checked>
+
+                    </div>
+
+                    <div class="preference-item">
+
+                        <label>
+
+                            Compact View
+
+                        </label>
+
+                        <p>
+
+                            Display more prompts in less space
+
+                        </p>
+
+                        <input type="checkbox">
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>  
+        
+           <!-- ==========================================
+             FOOTER
+        =========================================== -->
+
+        <footer class="footer">
+
+            <p>
+
+                © 2026 <strong>PromptVault</strong>
+
+                <span>|</span>
+
+                Built with HTML, CSS & JavaScript
+
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- ==========================================
+         MODAL (SHARED SYSTEM)
+    =========================================== -->
+
+    <div
+        id="promptModal"
+        class="modal-overlay hidden"
+        aria-hidden="true">
+
+        <div
+            class="modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle">
+
+            <div class="modal-header">
+
+                <h2 id="modalTitle">
+
+                    New Prompt
+
+                </h2>
+
+                <button
+                    id="closeModal"
+                    class="modal-close"
+                    type="button"
+                    aria-label="Close Modal">
+
+                    <i data-lucide="x"></i>
+
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <form id="promptForm" class="prompt-form">
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Title
+
+                        </label>
+
+                        <input
+                            id="promptTitle"
+                            type="text"
+                            maxlength="100">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Prompt
+
+                        </label>
+
+                        <textarea
+                            id="promptText"
+                            maxlength="5000"></textarea>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button
+                    id="cancelModal"
+                    class="secondary-btn"
+                    type="button">
+
+                    Cancel
+
+                </button>
+
+                <button
+                    id="savePrompt"
+                    class="primary-modal-btn"
+                    type="submit"
+                    form="promptForm">
+
+                    Save
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================================
+         TOAST CONTAINER
+    =========================================== -->
+
+    <div
+        id="toast-container"
+        class="toast-container"
+        aria-live="polite"
+        aria-atomic="true">
+
+    </div>
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/theme.js"></script>
+
+    <script src="js/ui.js"></script>
+
+    <script src="js/app.js"></script>
+
+    <!-- ==========================================
+         SETTINGS PAGE SCRIPT
+    =========================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            if (typeof lucide !== "undefined") {
+
+                lucide.createIcons();
+
+            }
+
+            /* ===============================
+               THEME BUTTON (LARGE)
+            =============================== */
+
+            const bigThemeBtn = document.getElementById("themeToggleLarge");
+
+            if (bigThemeBtn && window.Theme) {
+
+                bigThemeBtn.addEventListener("click", () => {
+
+                    Theme.toggleTheme();
+
+                });
+
+            }
+
+            /* ===============================
+               EXPORT DATA
+            =============================== */
+
+            const exportBtn = document.getElementById("exportBtn");
+
+            if (exportBtn && window.Storage) {
+
+                exportBtn.addEventListener("click", () => {
+
+                    const data = Storage.exportData();
+
+                    const blob = new Blob([data], { type: "application/json" });
+
+                    const url = URL.createObjectURL(blob);
+
+                    const a = document.createElement("a");
+
+                    a.href = url;
+
+                    a.download = "promptvault-backup.json";
+
+                    a.click();
+
+                    URL.revokeObjectURL(url);
+
+                });
+
+            }
+
+            /* ===============================
+               IMPORT DATA
+            =============================== */
+
+            const importBtn = document.getElementById("importBtn");
+            const importFile = document.getElementById("importFile");
+
+            if (importBtn && importFile) {
+
+                importBtn.addEventListener("click", () => {
+
+                    importFile.click();
+
+                });
+
+                importFile.addEventListener("change", (event) => {
+
+                    const file = event.target.files[0];
+
+                    if (!file) return;
+
+                    const reader = new FileReader();
+
+                    reader.onload = (e) => {
+
+                        const success = Storage.importData(e.target.result);
+
+                        if (success) {
+
+                            alert("Import successful!");
+
+                            location.reload();
+
+                        } else {
+
+                            alert("Invalid file!");
+
+                        }
+
+                    };
+
+                    reader.readAsText(file);
+
+                });
+
+            }
+
+            /* ===============================
+               CLEAR DATA
+            =============================== */
+
+            const clearBtn = document.getElementById("clearDataBtn");
+
+            if (clearBtn && window.Storage) {
+
+                clearBtn.addEventListener("click", () => {
+
+                    const confirmDelete = confirm(
+                        "Are you sure you want to delete ALL data?"
+                    );
+
+                    if (!confirmDelete) return;
+
+                    Storage.clear();
+
+                    alert("All data cleared!");
+
+                    location.reload();
+
+                });
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>     

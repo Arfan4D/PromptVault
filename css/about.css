@@ -1,0 +1,175 @@
+/* ==========================================
+   PROMPTVAULT
+   about.css
+   About Page Styling
+========================================== */
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-primary, #111);
+}
+
+.hero p {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color: var(--text-secondary, #555);
+    max-width: 600px;
+}
+
+/* ==========================================
+   SECTION WRAPPER
+========================================== */
+
+.section {
+    margin-top: 2.5rem;
+}
+
+/* Section Title */
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.section-title h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text-primary, #111);
+}
+
+.section-title span {
+    font-size: 0.9rem;
+    color: var(--text-secondary, #666);
+}
+
+/* ==========================================
+   STATS / CARDS GRID
+========================================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
+}
+
+/* Card Style */
+
+.stat-card {
+    background: var(--card-bg, #fff);
+    border: 1px solid var(--border-color, #eee);
+    border-radius: 14px;
+    padding: 1.2rem;
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover Effect */
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Icon */
+
+.stat-card i {
+    width: 28px;
+    height: 28px;
+    color: var(--primary, #4f46e5);
+    margin-bottom: 0.6rem;
+}
+
+/* Title */
+
+.stat-card h2 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: var(--text-primary, #111);
+}
+
+/* Description */
+
+.stat-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary, #666);
+    line-height: 1.4;
+}
+
+/* ==========================================
+   ABOUT HERO BUTTON
+========================================== */
+
+.primary-btn {
+    background: var(--primary, #4f46e5);
+    color: #fff;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.primary-btn:hover {
+    background: var(--primary-dark, #4338ca);
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-title {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================
+   DARK MODE SUPPORT
+========================================== */
+
+body.dark .stat-card {
+    background: #1f1f1f;
+    border-color: #333;
+}
+
+body.dark .hero h1,
+body.dark .section-title h2 {
+    color: #fff;
+}
+
+body.dark .hero p,
+body.dark .section-title span,
+body.dark .stat-card p {
+    color: #bbb;
+}
